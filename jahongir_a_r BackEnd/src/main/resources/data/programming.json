@@ -1,0 +1,42 @@
+{
+  "languages": ["Java", "Python", "C++", "Kotlin"],
+  "technologies": ["Spring Boot", "REST API", "OOP", "PostgreSQL", "Oracle XE"],
+  "tools": ["Windows 10", "Linux WSL", "VS Code", "PyCharm", "IntelliJ IDEA", "Android Studio"],
+  "projects": [
+    {
+      "name": "for Teachers",
+      "description": "aiogram 3 va HEMIS bilan ishlovchi Telegram bot.",
+      "url": "TODO"
+    },
+    {
+      "name": "Akademik hujjatlar generatori",
+      "description": "Akademik hujjatlarni yaratish uchun bot.",
+      "url": "TODO"
+    },
+    {
+      "name": "Kotlin Android ilovalar",
+      "description": "Kotlin tilida yaratilgan Android ilovalar.",
+      "url": "TODO"
+    },
+    {
+      "name": "MULTISCAN SDK",
+      "description": "Java JNA orqali MULTISCAN SDK bilan ishlash.",
+      "url": "TODO"
+    },
+    {
+      "name": "UzTrip Pro",
+      "description": "TODO",
+      "url": "TODO"
+    },
+    {
+      "name": "CyberMatrix",
+      "description": "TODO",
+      "url": "TODO"
+    }
+  ],
+  "ctf": {
+    "team": "NetForce",
+    "events": ["Cyberkent CTF"],
+    "areas": ["Veb", "Forensics", "Steganografiya"]
+  }
+}

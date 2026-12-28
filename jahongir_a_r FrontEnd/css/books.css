@@ -1,0 +1,9 @@
+.book-card { display: flex; min-height: 158px; gap: 17px; align-items: flex-start; }
+.book-cover { display: grid; width: 41px; height: 55px; flex: 0 0 auto; place-items: center; border: 1px solid color-mix(in srgb, var(--accent) 36%, var(--line)); border-radius: 5px 9px 9px 5px; color: var(--accent); background: var(--accent-soft); font-family: var(--font-mono); font-size: 11px; box-shadow: inset 4px 0 color-mix(in srgb, var(--accent) 13%, transparent); }
+.book-copy { min-width: 0; }
+.book-copy h2 { margin: 2px 0 7px; }
+.book-author { margin-bottom: 9px !important; font-size: 11px !important; }
+.book-note { color: var(--accent) !important; font-size: 11px !important; }
+.listening-note { display: flex; align-items: center; gap: 14px; margin-top: 20px; }
+.listening-icon { display: grid; width: 42px; height: 42px; flex: 0 0 auto; place-items: center; border-radius: var(--radius); color: var(--accent); background: var(--accent-soft); }
+.listening-icon svg { width: 20px; height: 20px; }

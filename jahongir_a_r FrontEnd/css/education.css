@@ -1,0 +1,5 @@
+.education-card { position: relative; overflow: hidden; }
+.education-card::after { position: absolute; top: 0; right: 0; width: 4px; height: 100%; background: var(--accent); content: ''; }
+.education-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 19px; }
+.education-meta span { padding: 7px 9px; border-radius: var(--radius); color: var(--accent); background: var(--accent-soft); font-family: var(--font-mono); font-size: 10px; }
+.education-place { margin-bottom: 8px; font-size: clamp(19px, 3vw, 26px); }

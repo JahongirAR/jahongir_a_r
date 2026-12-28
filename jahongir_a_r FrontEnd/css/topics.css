@@ -1,0 +1,2 @@
+.topic-card { min-height: 190px; }
+.topic-index { display: inline-block; margin-bottom: 18px; color: var(--accent); font-family: var(--font-mono); font-size: 11px; }

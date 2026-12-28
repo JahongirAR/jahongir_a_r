@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Etik xakerlik",
+    "description": "Etik xakerlik mavzusiga qiziqadi."
+  },
+  {
+    "title": "Tarmoq xavfsizligi",
+    "description": "Tarmoq xavfsizligi mavzusiga qiziqadi."
+  },
+  {
+    "title": "Kriptografiya (AES)",
+    "description": "Kriptografiya, jumladan AES mavzusiga qiziqadi."
+  },
+  {
+    "title": "Mashinali o‘qish",
+    "description": "Mashinali o‘qish mavzusiga qiziqadi."
+  },
+  {
+    "title": "ABAC",
+    "description": "ABAC mavzusiga qiziqadi."
+  }
+]

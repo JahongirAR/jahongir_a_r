@@ -1,0 +1,16 @@
+[
+  {"id": "nukus", "name": "Nukus", "latitude": 42.4600, "longitude": 59.6100},
+  {"id": "andijon", "name": "Andijon", "latitude": 40.7821, "longitude": 72.3442},
+  {"id": "buxoro", "name": "Buxoro", "latitude": 39.7747, "longitude": 64.4286},
+  {"id": "jizzax", "name": "Jizzax", "latitude": 40.1158, "longitude": 67.8422},
+  {"id": "qarshi", "name": "Qarshi", "latitude": 38.8606, "longitude": 65.7891},
+  {"id": "navoiy", "name": "Navoiy", "latitude": 40.1039, "longitude": 65.3688},
+  {"id": "namangan", "name": "Namangan", "latitude": 41.0058, "longitude": 71.6436},
+  {"id": "samarqand", "name": "Samarqand", "latitude": 39.6542, "longitude": 66.9597},
+  {"id": "termiz", "name": "Termiz", "latitude": 37.2242, "longitude": 67.2783},
+  {"id": "guliston", "name": "Guliston", "latitude": 40.4897, "longitude": 68.7842},
+  {"id": "nurafshon", "name": "Nurafshon", "latitude": 41.0321, "longitude": 69.3626},
+  {"id": "fargona", "name": "Farg‘ona", "latitude": 40.3864, "longitude": 71.7864},
+  {"id": "urganch", "name": "Urganch", "latitude": 41.5500, "longitude": 60.6333},
+  {"id": "tashkent", "name": "Toshkent", "latitude": 41.2995, "longitude": 69.2401}
+]

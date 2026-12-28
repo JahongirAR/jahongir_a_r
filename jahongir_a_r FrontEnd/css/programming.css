@@ -1,0 +1,24 @@
+.programming-layout { display: grid; grid-template-columns: 1fr .8fr; gap: 16px; }
+.github-profile { margin: 16px 0 0; font-size: 13px; }
+.stack-card { min-height: 180px; }
+.stack-card .tag-list { margin-top: 17px; }
+.wide-card { grid-column: 1 / -1; }
+.project-list { display: grid; gap: 12px; margin-top: 17px; }
+.project-item { display: flex; justify-content: space-between; align-items: center; gap: 15px; padding: 13px 0; border-top: 1px solid var(--line); }
+.project-item:first-child { border-top: 0; padding-top: 0; }
+.project-name { font-size: 13px; font-weight: 800; }
+.project-description { margin-top: 4px; color: var(--muted); font-size: 11px; line-height: 1.6; }
+.project-link { flex: 0 0 auto; color: var(--accent); font-size: 11px; }
+.ctf-meta { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 17px; }
+.ctf-meta strong { display: block; margin-bottom: 8px; color: var(--muted); font-size: 10px; font-weight: 600; }
+.repo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px; margin-top: 17px; }
+.repo-card { display: flex; min-height: 151px; flex-direction: column; padding: 17px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface-container); transition: transform .18s ease, border-color .18s ease; }
+.repo-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.repo-name { display: flex; align-items: center; gap: 8px; overflow-wrap: anywhere; color: var(--blue); font-family: var(--font-mono); font-size: 12px; font-weight: 500; }
+.repo-name svg { width: 14px; height: 14px; flex: 0 0 auto; }
+.repo-description { flex: 1; margin: 12px 0 15px; color: var(--muted); font-size: 11px; line-height: 1.65; }
+.repo-meta { display: flex; flex-wrap: wrap; gap: 12px; color: var(--muted); font-family: var(--font-mono); font-size: 10px; }
+.repo-language::before { display: inline-block; width: 7px; height: 7px; margin-right: 5px; border-radius: 50%; background: var(--accent); content: ''; }
+.programming-footer-note { margin-top: 12px !important; font-size: 11px !important; }
+@media (max-width: 850px) { .repo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .programming-layout { grid-template-columns: 1fr; } .wide-card { grid-column: auto; } .repo-grid { grid-template-columns: 1fr; } }

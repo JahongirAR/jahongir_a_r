@@ -1,0 +1,19 @@
+.hero { position: relative; overflow: hidden; padding: clamp(25px, 6vw, 64px); border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(130deg, var(--surface-container), transparent 120%), var(--bg-soft); box-shadow: var(--shadow); }
+.hero::after { position: absolute; top: -85px; right: -70px; width: 320px; height: 320px; border: 1px solid color-mix(in srgb, var(--accent) 13%, transparent); border-radius: 50%; box-shadow: 0 0 0 42px color-mix(in srgb, var(--accent) 2.5%, transparent), 0 0 0 84px color-mix(in srgb, var(--accent) 2%, transparent); content: ''; pointer-events: none; }
+.hero-content { position: relative; z-index: 1; }
+.hero h1 { margin-bottom: 19px; }
+.hero .lead { max-width: 590px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 27px; }
+.button-link { display: inline-flex; min-height: 43px; align-items: center; justify-content: center; gap: 9px; padding: 0 16px; border: 1px solid var(--line); border-radius: var(--radius); color: var(--text); background: var(--surface); font-size: 12px; font-weight: 800; transition: transform .18s ease, border-color .18s ease; }
+.button-link:hover { transform: translateY(-2px); border-color: var(--accent); }
+.button-link.primary { border-color: var(--blue); color: var(--blue-foreground); background: var(--blue); }
+.button-link svg { width: 15px; height: 15px; }
+.quick-facts { margin-top: 17px; }
+.fact-card { min-height: 145px; }
+.fact-value { display: block; margin-top: 14px; color: var(--text); font-size: 15px; font-weight: 800; }
+.contact-list { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 30px; }
+.contact-link { display: inline-flex; align-items: center; gap: 7px; padding: 8px 11px; border: 1px solid var(--line); border-radius: var(--radius); color: var(--muted); font-size: 11px; }
+.contact-link:hover { color: var(--accent); border-color: var(--accent); }
+.contact-link[aria-disabled='true'] { opacity: .7; }
+.contact-link svg { width: 13px; height: 13px; }
+@media (max-width: 700px) { .hero::after { right: -210px; } }

@@ -1,0 +1,3 @@
+.hobby-card { min-height: 206px; transition: transform .18s ease, border-color .18s ease; }
+.hobby-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.hobby-number { margin-bottom: 20px; color: var(--accent); font-family: var(--font-mono); font-size: 11px; }
