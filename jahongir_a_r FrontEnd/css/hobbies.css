@@ -1,3 +1,11 @@
-.hobby-card { min-height: 206px; transition: transform .18s ease, border-color .18s ease; }
+.hobby-card { min-height: 245px; transition: transform .18s ease, border-color .18s ease; }
 .hobby-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
 .hobby-number { margin-bottom: 20px; color: var(--accent); font-family: var(--font-mono); font-size: 11px; }
+.hobby-card-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.hobby-card-heading .hobby-number { margin-bottom: 15px; }
+.hobby-category { color: var(--accent); font-size: 10px; }
+.hobby-tags { margin-top: 13px; }
+.hobby-tags .tag { padding: 4px 7px; font-size: 10px; }
+.hobby-details { margin-top: 13px; border-top: 1px solid var(--line); padding-top: 10px; color: var(--muted); font-size: 11px; line-height: 1.6; }
+.hobby-details summary { color: var(--accent); cursor: pointer; }
+.hobby-details ul { display: grid; gap: 5px; margin: 9px 0 0; padding-left: 17px; }

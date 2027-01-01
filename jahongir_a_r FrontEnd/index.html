@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#020817">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <script src="js/theme.js"></script>
   <script src="js/config.js" defer></script>
   <meta name="description" content="Jahongir Abduvahobovning shaxsiy biografiya sayti.">
@@ -13,6 +14,7 @@
   <script src="js/common.js" defer></script>
   <script src="js/settings.js" defer></script>
   <script src="js/weather-effects.js" defer></script>
+  <script src="js/home-weather.js" defer></script>
   <script src="js/index.js" defer></script>
 </head>
 <body>
@@ -36,6 +38,28 @@
       <article class="card fact-card"><span class="section-label">Joylashuv</span><span class="fact-value" id="about-city">Yuklanmoqda…</span></article>
       <article class="card fact-card"><span class="section-label">Faoliyat</span><span class="fact-value">Talaba · Dasturchi</span></article>
       <article class="card fact-card"><span class="section-label">Qiziqish</span><span class="fact-value">Kiberxavfsizlik · CTF</span></article>
+    </section>
+    <section class="home-weather card" aria-labelledby="home-weather-title">
+      <div class="home-weather-heading">
+        <div><p class="section-label">O‘zbekiston bo‘ylab</p><h2 id="home-weather-title">Ob-havo</h2></div>
+        <label for="home-weather-city">Shahar<select id="home-weather-city"><option value="tashkent">Toshkent</option></select></label>
+      </div>
+      <div id="home-weather-status" class="status-box" role="status" aria-live="polite" hidden></div>
+      <div class="home-weather-current" id="home-weather-current" hidden>
+        <div class="weather-main-reading"><strong id="home-weather-temperature">—</strong><span id="home-weather-condition"></span><small id="home-weather-updated"></small></div>
+        <dl class="weather-metrics">
+          <div><dt>His etiladi</dt><dd id="home-weather-feels-like">—</dd></div>
+          <div><dt>Namlik</dt><dd id="home-weather-humidity">—</dd></div>
+          <div><dt>Shamol</dt><dd id="home-weather-wind">—</dd></div>
+          <div><dt>Kun vaqti</dt><dd id="home-weather-day">—</dd></div>
+        </dl>
+      </div>
+      <div class="weather-forecast" id="home-weather-forecast" aria-label="Besh kunlik ob-havo"></div>
+      <p class="weather-attribution">Ma’lumot manbasi: <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></p>
+    </section>
+    <section class="profile-details grid grid-2" aria-label="Profil yo‘nalishlari va tajriba">
+      <article class="card"><p class="section-label">Nimalarga qiziqadi</p><h2>Asosiy yo‘nalishlar</h2><ul class="tag-list" id="about-focus-areas"></ul></article>
+      <article class="card"><p class="section-label">Qisqacha</p><h2>Faoliyat va tajriba</h2><ul class="profile-highlights" id="about-highlights"></ul></article>
     </section>
     <div class="status-box" id="page-status" role="status" aria-live="polite" hidden></div>
   </main>

@@ -1,37 +1,91 @@
 {
-  "languages": ["Java", "Python", "C++", "Kotlin"],
-  "technologies": ["Spring Boot", "REST API", "OOP", "PostgreSQL", "Oracle XE"],
-  "tools": ["Windows 10", "Linux WSL", "VS Code", "PyCharm", "IntelliJ IDEA", "Android Studio"],
+  "languages": ["Java", "Python", "C++", "Kotlin", "JavaScript", "TypeScript", "HTML", "CSS"],
+  "technologies": ["Spring Boot", "Spring Security", "REST API", "React", "OOP", "PostgreSQL", "H2", "SQLite", "Oracle XE", "Telegram Bot API", "Pyodide", "PWA"],
+  "tools": ["Windows 10", "Linux WSL", "VS Code", "PyCharm", "IntelliJ IDEA", "Android Studio", "Git", "Maven", "Gradle"],
   "projects": [
     {
-      "name": "for Teachers",
-      "description": "aiogram 3 va HEMIS bilan ishlovchi Telegram bot.",
-      "url": "TODO"
+      "name": "Toshkent avtobus boti",
+      "description": "GTFS ma’lumotlari, xarita va kelish vaqtlariga ogohlantirishlar bilan ishlaydigan Telegram mini app.",
+      "url": "https://github.com/JahongirAR/BusToBot",
+      "category": "Telegram bot",
+      "technologies": ["Python", "Telegram Mini App", "GTFS", "Yandex Maps"]
     },
     {
-      "name": "Akademik hujjatlar generatori",
-      "description": "Akademik hujjatlarni yaratish uchun bot.",
-      "url": "TODO"
+      "name": "FlowBoard Pro",
+      "description": "React, TypeScript, Java 21, Spring Boot va H2 asosidagi Agile loyihalar va vazifalar platformasi.",
+      "url": "https://github.com/JahongirAR/flowboard-pro",
+      "category": "Full-stack platforma",
+      "technologies": ["React", "TypeScript", "Java 21", "Spring Boot", "H2"]
     },
     {
-      "name": "Kotlin Android ilovalar",
-      "description": "Kotlin tilida yaratilgan Android ilovalar.",
-      "url": "TODO"
-    },
-    {
-      "name": "MULTISCAN SDK",
-      "description": "Java JNA orqali MULTISCAN SDK bilan ishlash.",
-      "url": "TODO"
-    },
-    {
-      "name": "UzTrip Pro",
-      "description": "TODO",
-      "url": "TODO"
+      "name": "JWT Login",
+      "description": "Spring Security, RS256 JWT, PostgreSQL va JavaScript interfeysi asosidagi autentifikatsiya tizimi.",
+      "url": "https://github.com/JahongirAR/JWTLogin",
+      "category": "Web xavfsizligi",
+      "technologies": ["Java", "Spring Security", "JWT", "PostgreSQL", "JavaScript"]
     },
     {
       "name": "CyberMatrix",
-      "description": "TODO",
-      "url": "TODO"
+      "description": "Kiberxavfsizlikni o‘rganish va xavfsizlik hodisalari uchun demo frontend va Spring Boot backend.",
+      "url": "https://github.com/JahongirAR/CyberMatrix",
+      "category": "Kiberxavfsizlik",
+      "technologies": ["Java", "Spring Boot", "HTML", "CSS", "JavaScript"]
+    },
+    {
+      "name": "YouTube Saver Bot",
+      "description": "YouTube video, playlist va MP3 audio fayllarni Telegram orqali yuklab beruvchi bot.",
+      "url": "https://github.com/JahongirAR/youtube-saver-bot",
+      "category": "Telegram bot",
+      "technologies": ["Python", "Telegram Bot API", "SQLite"]
+    },
+    {
+      "name": "Classical Cryptography Visualizer",
+      "description": "Brauzer ichida Python va Pyodide orqali klassik kriptografiya algoritmlarini vizualizatsiya qiluvchi PWA.",
+      "url": "https://github.com/JahongirAR/classic_crypto",
+      "category": "Kriptografiya",
+      "technologies": ["Python", "Pyodide", "WebAssembly", "JavaScript", "PWA"]
+    },
+    {
+      "name": "ProjectForPhone",
+      "description": "Android platformasi uchun Kotlin tilida ishlab chiqilgan mobil ilova loyihasi.",
+      "url": "https://github.com/JahongirAR/ProjectForPhone",
+      "category": "Android ilova",
+      "technologies": ["Kotlin", "Android"]
+    },
+    {
+      "name": "for Teachers",
+      "description": "HEMIS bilan ishlashga mo‘ljallangan aiogram 3 asosidagi Telegram bot.",
+      "url": "",
+      "category": "Telegram bot",
+      "technologies": ["Python", "aiogram 3", "HEMIS"]
+    },
+    {
+      "name": "Akademik hujjatlar generatori",
+      "description": "Akademik hujjatlarni tayyorlashni avtomatlashtirishga mo‘ljallangan bot loyihasi.",
+      "url": "",
+      "category": "Avtomatlashtirish",
+      "technologies": []
+    },
+    {
+      "name": "MULTISCAN SDK integratsiyasi",
+      "description": "Java JNA yordamida MULTISCAN SDK bilan ishlashni o‘rganuvchi loyiha.",
+      "url": "",
+      "category": "SDK integratsiyasi",
+      "technologies": ["Java", "JNA", "MULTISCAN SDK"]
+    },
+    {
+      "name": "UzTrip Pro",
+      "description": "Loyiha nomi qayd etilgan; ommaviy tavsif va manzili hozircha mavjud emas.",
+      "url": "",
+      "category": "Sayohat",
+      "technologies": []
+    },
+    {
+      "name": "Shaxsiy biografiya sayti",
+      "description": "Bo‘limlarni JSON’dan beruvchi Spring Boot REST API va moslashuvchan JavaScript frontend.",
+      "url": "https://github.com/JahongirAR/jahongir_a_r",
+      "category": "Full-stack sayt",
+      "technologies": ["Java", "Spring Boot", "REST API", "JavaScript", "HTML", "CSS"]
     }
   ],
   "ctf": {

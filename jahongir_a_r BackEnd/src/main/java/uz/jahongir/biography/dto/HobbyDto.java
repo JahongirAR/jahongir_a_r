@@ -1,4 +1,12 @@
 package uz.jahongir.biography.dto;
 
-public record HobbyDto(String title, String description) {
+import java.util.List;
+
+public record HobbyDto(
+        String title,
+        String description,
+        String category,
+        List<String> relatedTopics,
+        List<String> highlights
+) {
 }

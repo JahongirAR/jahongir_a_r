@@ -3,3 +3,6 @@
 .education-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 19px; }
 .education-meta span { padding: 7px 9px; border-radius: var(--radius); color: var(--accent); background: var(--accent-soft); font-family: var(--font-mono); font-size: 10px; }
 .education-place { margin-bottom: 8px; font-size: clamp(19px, 3vw, 26px); }
+.education-overview { margin-top: 16px !important; }
+.education-focus, .education-skills { margin-top: 20px; }
+.education-focus h3, .education-skills h3 { margin-bottom: 10px; font-size: 12px; }

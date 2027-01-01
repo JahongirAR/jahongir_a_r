@@ -1,26 +1,68 @@
 [
   {
     "title": "Recurve kamondan o‘q otish",
-    "description": "Recurve kamondan o‘q otish bilan shug‘ullanadi."
+    "description": "Recurve turidagi kamon bilan nishonga otish; diqqat, to‘g‘ri holat va aniqlikni talab qiladigan sport mashg‘uloti.",
+    "category": "Sport",
+    "relatedTopics": ["Recurve kamon", "Nishonga olish", "Sport"],
+    "highlights": [
+      "Tana holati va muvozanatga e’tibor beriladi",
+      "Nafas va harakatni boshqarish aniqlikka yordam beradi",
+      "Mashg‘ulotda xavfsizlik qoidalariga amal qilish muhim"
+    ]
   },
   {
     "title": "Uyda kuch mashqlari",
-    "description": "Uyda kuch mashqlarini bajaradi."
+    "description": "Uy sharoitida jihozlar bilan yoki tana vaznidan foydalanib muntazam kuch mashqlarini bajarish.",
+    "category": "Sport",
+    "relatedTopics": ["Kuch mashqlari", "Tana vazni bilan mashq", "Sog‘lom odatlar"],
+    "highlights": [
+      "Mashqlarni to‘g‘ri texnika bilan bajarish jarohat xavfini kamaytiradi",
+      "Mashg‘ulot oldidan badan qizdirish foydali",
+      "Dam olish va muntazamlik mashg‘ulotning bir qismi hisoblanadi"
+    ]
   },
   {
     "title": "Real Madrid va Ronaldu",
-    "description": "Real Madrid va Ronaldu muxlisi."
+    "description": "Real Madrid jamoasi va Krishtianu Ronaldu futbol faoliyatiga qiziqish.",
+    "category": "Futbol",
+    "relatedTopics": ["Real Madrid", "Krishtianu Ronaldu", "Futbol"],
+    "highlights": [
+      "Jamoa va futbolchi faoliyati kuzatib boriladi",
+      "Futbol o‘yinlari va muhim natijalar qiziqish uyg‘otadi",
+      "Futbol sporti jamoaviy o‘yin va strategiyani birlashtiradi"
+    ]
   },
   {
     "title": "Mercedes-Benz",
-    "description": "Mercedes-Benz avtomobillariga qiziqadi."
+    "description": "Mercedes-Benz avtomobillari, ularning modellari va dizayniga qiziqish.",
+    "category": "Avtomobillar",
+    "relatedTopics": ["Mercedes-Benz", "Avtomobil dizayni", "Muhandislik"],
+    "highlights": [
+      "Turli davrlardagi modellar va ularning dizayn yechimlari",
+      "Avtomobil texnologiyalari va qulaylik xususiyatlari",
+      "Brend tarixi va avtomobil sanoatidagi o‘rni"
+    ]
   },
   {
     "title": "Counter-Strike 1.6 va Blur",
-    "description": "Counter-Strike 1.6 va Blur o‘yinlarini yoqtiradi."
+    "description": "Counter-Strike 1.6 jamoaviy shooter va Blur arkada poyga o‘yinlarini yoqtiradi.",
+    "category": "Video o‘yinlar",
+    "relatedTopics": ["Counter-Strike 1.6", "Blur", "Strategiya", "Poyga"],
+    "highlights": [
+      "Counter-Strike 1.6 jamoaviy muvofiqlik va xarita bilimiga tayanadi",
+      "Blur klassik poyga va arkada elementlarini birlashtiradi",
+      "Har ikki o‘yin tezkor qaror qabul qilishni talab qiladi"
+    ]
   },
   {
     "title": "Tuyuq yozish",
-    "description": "She’r, xususan tuyuq yozadi."
+    "description": "She’riyatga qiziqadi va o‘zbek mumtoz adabiyotidagi tuyuq janrida ijod qiladi.",
+    "category": "Ijod",
+    "relatedTopics": ["O‘zbek adabiyoti", "She’riyat", "Tuyuq"],
+    "highlights": [
+      "So‘z tanlash va mazmunni ixcham ifodalashga e’tibor qaratiladi",
+      "Tuyuq mumtoz she’riyatning o‘ziga xos janrlaridan biridir",
+      "She’r yozish lug‘at boyligi va badiiy ifodani mashq qildiradi"
+    ]
   }
 ]

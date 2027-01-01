@@ -5,7 +5,11 @@ Shaxsiy biografiya loyihasi: ma’lumotlarni ko‘rsatadigan statik frontend va 
 ## Imkoniyatlar
 
 - Bosh sahifa va biografiya bo‘limlari: ta’lim, qiziqishlar, dasturlash, mavzular va kitoblar.
-- Backend orqali biografiya ma’lumotlarini, GitHub repozitoriyalarini va ob-havoni olish.
+- Backend orqali biografiya ma’lumotlari, 12 ta loyiha, GitHub repozitoriylari va ob-havoni olish.
+- Loyihalarni nomi, texnologiyasi va yo‘nalishi bo‘yicha qidirish va filtrlash.
+- Bosh sahifada shahar tanlab joriy ob-havo va 5 kunlik prognozni ko‘rish.
+- Kitoblarni qidirish, janr bo‘yicha filtrlash va sevimlilar javoniga saqlash.
+- Hobbilar bo‘yicha qidirish hamda mavzulardagi o‘rganish bosqichlarini kuzatish.
 - Yorug‘/qorong‘i mavzu va moslashuvchan sahifa ko‘rinishi.
 
 ## Texnologiyalar
@@ -45,13 +49,7 @@ npm start
 
 Sayt `http://localhost:3000` manzilida ochiladi.
 
-Mahalliy ishga tushirishda frontend va backend turli portlarda bo‘lgani uchun `jahongir_a_r FrontEnd/js/config.js` faylidagi API manzilini quyidagicha sozlang:
-
-```js
-apiBaseUrl: 'http://localhost:8080/api',
-```
-
-Backend CORS sozlamasidagi `FRONTEND_URL` qiymati frontend manzili (`http://localhost:3000`) bilan mos bo‘lishi kerak. Bir xil domen orqali joylashtirilganda standart `/api` manzilidan foydalanish mumkin.
+Frontend localhost’da backend API manzilini avtomatik `http://localhost:8080/api` qilib tanlaydi; boshqa domenlarda bir domenli joylashtirish uchun `/api` ishlatiladi. Backend CORS sozlamasidagi `FRONTEND_URL` qiymati frontend manzili (`http://localhost:3000`) bilan mos bo‘lishi kerak.
 
 ## API yo‘llari
 
@@ -80,4 +78,4 @@ Biografiya ma’lumotlari backend’dagi `src/main/resources/data/` JSON fayllar
 
 ## Eslatma
 
-Backend faqat o‘qish API’dir; ma’lumotlar bazasi, autentifikatsiya yoki admin panel yo‘q. Ayrim shaxsiy ma’lumotlar hali `TODO` bilan belgilangan.
+Backend faqat o‘qish API’dir; ma’lumotlar bazasi, autentifikatsiya yoki admin panel yo‘q.

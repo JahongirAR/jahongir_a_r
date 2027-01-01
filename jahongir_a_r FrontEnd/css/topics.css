@@ -1,2 +1,18 @@
-.topic-card { min-height: 190px; }
+.topic-card { min-height: 360px; }
 .topic-index { display: inline-block; margin-bottom: 18px; color: var(--accent); font-family: var(--font-mono); font-size: 11px; }
+.topic-card-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.topic-card-heading .topic-index { margin-bottom: 13px; }
+.topic-category { color: var(--accent); font-size: 10px; }
+.topic-concepts { margin: 13px 0; }
+.topic-concepts .tag { padding: 4px 7px; font-size: 10px; }
+.topic-details { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 12px; color: var(--muted); font-size: 11px; line-height: 1.65; }
+.topic-details summary { color: var(--accent); cursor: pointer; font-weight: 600; }
+.topic-progress { height: 5px; overflow: hidden; margin-top: 9px; border-radius: 99px; background: var(--line); }
+.topic-progress span { display: block; width: 0; height: 100%; border-radius: inherit; background: var(--accent); transition: width .18s ease; }
+.topic-step-list { display: grid; gap: 9px; margin-top: 11px; }
+.topic-step { display: flex; align-items: flex-start; gap: 9px; cursor: pointer; }
+.topic-step input { flex: 0 0 auto; margin: 3px 0 0; accent-color: var(--accent); }
+.topic-step:has(input:checked) span { color: var(--accent); text-decoration: line-through; text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+.topic-practice { margin-top: 16px; padding: 12px; border-radius: var(--radius); background: var(--surface); }
+.topic-practice h3 { margin-bottom: 7px; color: var(--accent); font-size: 11px; }
+.topic-practice ul { display: grid; gap: 7px; margin: 0; padding-left: 16px; color: var(--muted); font-size: 11px; line-height: 1.6; }

@@ -1,12 +1,92 @@
 [
-  {"title": "O‘tkan kunlar", "author": "TODO", "note": "Audio kitoblarni 1.75x tezlikda eshitadi."},
-  {"title": "Raqamli qal’a", "author": "TODO", "note": "Audio kitoblarni 1.75x tezlikda eshitadi."},
-  {"title": "Halqa", "author": "TODO", "note": "Audio kitoblarni 1.75x tezlikda eshitadi."},
-  {"title": "Sir", "author": "TODO", "note": "Audio kitoblarni 1.75x tezlikda eshitadi."},
-  {"title": "Dam", "author": "TODO", "note": "Audio kitoblarni 1.75x tezlikda eshitadi."},
-  {"title": "Molxona", "author": "TODO", "note": "Audio kitoblarni 1.75x tezlikda eshitadi."},
-  {"title": "Yashamoq", "author": "TODO", "note": "Audio kitoblarni 1.75x tezlikda eshitadi."},
-  {"title": "Dunyoning ishlari", "author": "TODO", "note": "Audio kitoblarni 1.75x tezlikda eshitadi."},
-  {"title": "Ikki eshik orasida", "author": "TODO", "note": "Audio kitoblarni 1.75x tezlikda eshitadi."},
-  {"title": "Mehrobdan chayon", "author": "TODO", "note": "Audio kitoblarni 1.75x tezlikda eshitadi."}
+  {
+    "title": "O‘tkan kunlar",
+    "author": "Abdulla Qodiriy",
+    "note": "Audio kitoblarni 1.75x tezlikda eshitadi.",
+    "genre": "Tarixiy roman",
+    "summary": "Otabek va Kumush taqdiri orqali XIX asr Turkistonidagi ijtimoiy hayot, muhabbat va eskicha qarashlar to‘qnashuvini tasvirlaydi.",
+    "themes": ["Muhabbat", "Oila", "Jamiyat", "Tarix"],
+    "audio": true
+  },
+  {
+    "title": "Raqamli qal’a",
+    "author": "Dan Brown",
+    "note": "Audio kitoblarni 1.75x tezlikda eshitadi.",
+    "genre": "Texnologik triller",
+    "summary": "Maxfiylik, kriptografiya va kuchli hisoblash tizimlari atrofidagi xavfli poygani yorituvchi texnotriller.",
+    "themes": ["Kriptografiya", "Maxfiylik", "Texnologiya", "Ishonch"],
+    "audio": true
+  },
+  {
+    "title": "Halqa",
+    "author": "Muallif ma’lumoti tekshirilmoqda",
+    "note": "Audio kitoblarni 1.75x tezlikda eshitadi.",
+    "genre": "Janr aniqlashtirilmagan",
+    "summary": "Bu nom bilan turli asarlar mavjud. Noto‘g‘ri mazmun kiritmaslik uchun kitobning aniq nashri aniqlanmaguncha izoh qo‘shilmadi.",
+    "themes": [],
+    "audio": true
+  },
+  {
+    "title": "Sir",
+    "author": "Rhonda Byrne",
+    "note": "Audio kitoblarni 1.75x tezlikda eshitadi.",
+    "genre": "Ommabop psixologiya",
+    "summary": "Muallif fikr, e’tibor va maqsadga yo‘nalishning inson qarorlariga ta’sirini o‘z yondashuvi asosida tushuntiradi.",
+    "themes": ["Maqsad", "Fikr", "Motivatsiya"],
+    "audio": true
+  },
+  {
+    "title": "Dam",
+    "author": "Muallif ma’lumoti tekshirilmoqda",
+    "note": "Audio kitoblarni 1.75x tezlikda eshitadi.",
+    "genre": "Janr aniqlashtirilmagan",
+    "summary": "Kitobning aniq muallifi va nashri tasdiqlanmagani sabab mazmuni taxmin qilinmadi.",
+    "themes": [],
+    "audio": true
+  },
+  {
+    "title": "Molxona",
+    "author": "George Orwell",
+    "note": "Audio kitoblarni 1.75x tezlikda eshitadi.",
+    "genre": "Siyosiy allegoriya",
+    "summary": "Ferma hayvonlari qo‘zg‘oloni orqali hokimiyat, tenglik va inqilobiy g‘oyalarning buzilishini kinoya bilan ko‘rsatadi.",
+    "themes": ["Hokimiyat", "Tenglik", "Targ‘ibot", "Mas’uliyat"],
+    "audio": true
+  },
+  {
+    "title": "Yashamoq",
+    "author": "Yu Hua",
+    "note": "Audio kitoblarni 1.75x tezlikda eshitadi.",
+    "genre": "Tarixiy roman",
+    "summary": "Fugui ismli qahramonning hayoti orqali oilaviy yo‘qotishlar, sabr va insonning og‘ir davrlarda yashashga intilishini hikoya qiladi.",
+    "themes": ["Oila", "Sabr", "Yo‘qotish", "Hayot"],
+    "audio": true
+  },
+  {
+    "title": "Dunyoning ishlari",
+    "author": "O‘tkir Hoshimov",
+    "note": "Audio kitoblarni 1.75x tezlikda eshitadi.",
+    "genre": "Qissa va hikoyalar",
+    "summary": "Ona siymosi va kundalik hayot voqealari orqali mehr, xotira va insoniy munosabatlarni yorituvchi qissa.",
+    "themes": ["Ona", "Mehr", "Xotira", "Oila"],
+    "audio": true
+  },
+  {
+    "title": "Ikki eshik orasida",
+    "author": "O‘tkir Hoshimov",
+    "note": "Audio kitoblarni 1.75x tezlikda eshitadi.",
+    "genre": "Tarixiy roman",
+    "summary": "Urush va urushdan keyingi yillarni turli qahramonlar taqdiri orqali ko‘rsatib, insoniylik va vijdon masalalarini ochadi.",
+    "themes": ["Urush", "Vijdon", "Oila", "Insoniylik"],
+    "audio": true
+  },
+  {
+    "title": "Mehrobdan chayon",
+    "author": "Abdulla Qodiriy",
+    "note": "Audio kitoblarni 1.75x tezlikda eshitadi.",
+    "genre": "Tarixiy roman",
+    "summary": "Anvar va Ra’no muhabbati fonida xonlik davridagi adolatsizlik, mansabparastlik va ijtimoiy munosabatlarni tasvirlaydi.",
+    "themes": ["Muhabbat", "Adolat", "Jamiyat", "Tarix"],
+    "audio": true
+  }
 ]

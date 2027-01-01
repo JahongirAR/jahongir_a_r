@@ -25,23 +25,38 @@ class ReadOnlyApiTest {
         mockMvc.perform(get("/api/about"))
                 .andExpect(status().isOk())
                 .andExpect(content().contentTypeCompatibleWith("application/json"))
-                .andExpect(jsonPath("$.name").value("Jahongir Abduvahobov"));
+                .andExpect(jsonPath("$.name").value("Jahongir Abduvahobov"))
+                .andExpect(jsonPath("$.focusAreas.length()").value(5))
+                .andExpect(jsonPath("$.highlights.length()").value(4));
         mockMvc.perform(get("/api/education"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$[0].major").value("Axborot xavfsizligi"));
+                .andExpect(jsonPath("$[0].major").value("Axborot xavfsizligi"))
+                .andExpect(jsonPath("$[0].focusAreas.length()").value(6))
+                .andExpect(jsonPath("$[0].skills.length()").value(4));
         mockMvc.perform(get("/api/hobbies"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$[0].title").value("Recurve kamondan o‘q otish"));
+                .andExpect(jsonPath("$[0].title").value("Recurve kamondan o‘q otish"))
+                .andExpect(jsonPath("$[0].description").value(org.hamcrest.Matchers.containsString("aniqlik")))
+                .andExpect(jsonPath("$[0].highlights.length()").value(3));
         mockMvc.perform(get("/api/programming"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.languages[0]").value("Java"))
-                .andExpect(jsonPath("$.ctf.team").value("NetForce"));
+                .andExpect(jsonPath("$.ctf.team").value("NetForce"))
+                .andExpect(jsonPath("$.projects.length()").value(12))
+                .andExpect(jsonPath("$.projects[0].category").value("Telegram bot"))
+                .andExpect(jsonPath("$.projects[0].technologies[0]").value("Python"));
         mockMvc.perform(get("/api/topics"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$[0].title").value("Etik xakerlik"));
+                .andExpect(jsonPath("$[0].title").value("Etik xakerlik"))
+                .andExpect(jsonPath("$[4].description").value(org.hamcrest.Matchers.containsString("Attribute-Based Access Control")))
+                .andExpect(jsonPath("$[0].learningPath.length()").value(5))
+                .andExpect(jsonPath("$[0].practiceIdeas.length()").value(2));
         mockMvc.perform(get("/api/books"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$[0].author").value("TODO"));
+                .andExpect(jsonPath("$[0].author").value("Abdulla Qodiriy"))
+                .andExpect(jsonPath("$[7].author").value("O‘tkir Hoshimov"))
+                .andExpect(jsonPath("$[0].themes.length()").value(4))
+                .andExpect(jsonPath("$[0].audio").value(true));
         mockMvc.perform(get("/api/cities"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$[0].id").value("nukus"))

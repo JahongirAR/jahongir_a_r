@@ -1,22 +1,87 @@
 [
   {
     "title": "Etik xakerlik",
-    "description": "Etik xakerlik mavzusiga qiziqadi."
+    "description": "Tizim zaifliklarini faqat ruxsat bilan aniqlash, xavfni tushunish va himoyani kuchaytirish usullarini o‘rganish.",
+    "category": "Kiberxavfsizlik",
+    "concepts": ["Ruxsat va qamrov", "Zaiflik va tahdid modeli", "Xavfsizlik sinovi", "Mas’uliyatli xabar berish"],
+    "learningPath": [
+      "Tarmoq, operatsion tizim va veb ishlashining asoslarini o‘rganish",
+      "Test muhitida ruxsat doirasini aniq belgilash",
+      "Zaifliklarni xavfsiz laboratoriya mashqlarida tahlil qilish",
+      "Topilmani qayta ishlab ko‘rish va dalillarni yozib olish",
+      "Tuzatish yo‘lini tavsiya qilib, natijani hujjatlashtirish"
+    ],
+    "practiceIdeas": [
+      "Faqat o‘zingizga tegishli yoki ataylab o‘quv uchun yaratilgan laboratoriyada ishlash",
+      "Har bir topilma uchun ta’sir darajasi va tuzatish qadamlarini yozish"
+    ]
   },
   {
     "title": "Tarmoq xavfsizligi",
-    "description": "Tarmoq xavfsizligi mavzusiga qiziqadi."
+    "description": "Tarmoq protokollari, trafikni tahlil qilish, segmentatsiya va himoya choralariga e’tibor.",
+    "category": "Kiberxavfsizlik",
+    "concepts": ["TCP/IP va DNS", "Tarmoq segmentatsiyasi", "Firewall qoidalari", "Trafik tahlili"],
+    "learningPath": [
+      "IP manzillash va TCP/IP qatlamlari bilan tanishish",
+      "DNS, HTTP va TLS so‘rovlarining qanday ishlashini kuzatish",
+      "Lokal test trafikini paket analizatori bilan ko‘rib chiqish",
+      "Segmentatsiya va ruxsat qoidalarini sxema ko‘rinishida chizish",
+      "Tarmoqdagi ehtimoliy xavfni aniqlab, kamaytirish usulini taklif qilish"
+    ],
+    "practiceIdeas": [
+      "O‘zingiz boshqaradigan lokal virtual tarmoq topologiyasini tuzish",
+      "Oddiy tarmoq protokollari uchun qisqa izohli lug‘at yaratish"
+    ]
   },
   {
     "title": "Kriptografiya (AES)",
-    "description": "Kriptografiya, jumladan AES mavzusiga qiziqadi."
+    "description": "AES simmetrik shifrlash algoritmi, kalitlardan foydalanish va ma’lumot maxfiyligini ta’minlash tamoyillari.",
+    "category": "Kriptografiya",
+    "concepts": ["Simmetrik va ochiq kalitli shifrlash", "AES blok o‘lchami va kalit uzunligi", "Ishlash rejimlari", "Nonce va autentifikatsiya"],
+    "learningPath": [
+      "Shifrlash, xesh va raqamli imzo vazifalarini farqlash",
+      "AES uchun kalit va blok tushunchalarini o‘rganish",
+      "CBC, CTR va GCM kabi rejimlarning farqlarini solishtirish",
+      "Nonce takrorlanishi va kalit saqlash xatarlarini tushunish",
+      "Sinov ma’lumotlari bilan kutubxona orqali shifrlash amaliyotini bajarish"
+    ],
+    "practiceIdeas": [
+      "Tayyor kriptografik kutubxona bilan matnni shifrlab, qayta ochish",
+      "Bir xil kalit yoki nonce’ni qayta ishlatish oqibatlarini laboratoriyada ko‘rsatish"
+    ]
   },
   {
     "title": "Mashinali o‘qish",
-    "description": "Mashinali o‘qish mavzusiga qiziqadi."
+    "description": "Ma’lumotlardan andozalarni topish va modelni o‘qitish orqali bashorat qilish usullari.",
+    "category": "Sun’iy intellekt",
+    "concepts": ["Belgilangan va belgilanmagan ma’lumot", "O‘qitish va test to‘plamlari", "Klassifikatsiya va regressiya", "Model xatoligi"],
+    "learningPath": [
+      "Ma’lumotlarni tayyorlash, tekshirish va tozalashni o‘rganish",
+      "Klassifikatsiya va regressiya vazifalarini farqlash",
+      "Ma’lumotni o‘qitish va tekshiruv qismlariga ajratish",
+      "Oddiy bazaviy modelni yaratib, natijani mezonlar bilan baholash",
+      "Xatolar va ma’lumot tarafkashligini tahlil qilish"
+    ],
+    "practiceIdeas": [
+      "Ochiq, kichik ma’lumotlar to‘plami bilan klassifikator tajribasini bajarish",
+      "Model natijalarini sodda jadval yoki grafikda solishtirish"
+    ]
   },
   {
     "title": "ABAC",
-    "description": "ABAC mavzusiga qiziqadi."
+    "description": "Attribute-Based Access Control: foydalanuvchi, resurs va muhit atributlariga qarab ruxsat berish modeli.",
+    "category": "Kirish nazorati",
+    "concepts": ["Subject, object, action va environment", "Siyosat va qoidalar", "Minimal vakolat", "Qarorni audit qilish"],
+    "learningPath": [
+      "Rolga asoslangan va atributga asoslangan boshqaruvni solishtirish",
+      "Foydalanuvchi, resurs, amal va muhit atributlarini belgilash",
+      "Oddiy ruxsat siyosatini aniq shartlar bilan yozish",
+      "Ruxsat berish va rad etish holatlari uchun testlar tuzish",
+      "Siyosatni o‘zgartirganda kirish nazorati buzilmasligini tekshirish"
+    ],
+    "practiceIdeas": [
+      "Hujjatlarni bo‘lim, egasi va maxfiylik darajasi bo‘yicha himoyalovchi misol siyosat yozish",
+      "Har bir qaror uchun sababni qayd qiladigan oddiy audit jadvali yaratish"
+    ]
   }
 ]

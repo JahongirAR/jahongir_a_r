@@ -27,37 +27,37 @@ GitHub va Open-Meteo so‘rovlarining connect/read timeout’i 5 soniya. CORS fa
 ### `GET /api/about`
 
 ```json
-{"name":"Jahongir Abduvahobov","city":"Toshkent","summary":"Talaba, dasturchi va CTF ishtirokchisi.","contacts":[{"label":"GitHub","url":"https://github.com/JahongirAR"}]}
+{"name":"Jahongir Abduvahobov","city":"Toshkent","summary":"Axborot xavfsizligi yo‘nalishida tahsil olayotgan talaba...","contacts":[{"label":"GitHub","url":"https://github.com/JahongirAR"}],"focusAreas":["Java va Spring Boot backend dasturlash","Python va Telegram botlar","Axborot xavfsizligi va CTF","Kotlin va Android ilovalar","Veb interfeyslar va REST API"],"highlights":["Axborot xavfsizligi yo‘nalishida tahsil oladi","NetForce jamoasi bilan CTF musobaqalarida qatnashadi"]}
 ```
 
 ### `GET /api/education`
 
 ```json
-[{"place":"Xalqaro Islom akademiyasi","major":"Axborot xavfsizligi","group":"AX-2024/2028","year":"2-bosqich"}]
+[{"place":"Xalqaro Islom akademiyasi","major":"Axborot xavfsizligi","group":"AX-2024/2028","year":"2-bosqich","overview":"Profilidagi o‘qish yo‘nalishi va amaliy qiziqishlar.","focusAreas":["Veb xavfsizligi","Tarmoq xavfsizligi","Kriptografiya","Forensics"],"skills":["Muammoni aniqlash","Texnik mavzuni amalda o‘rganish","Natijani hujjatlashtirish","Jamoada ishlash"]}]
 ```
 
 ### `GET /api/hobbies`
 
 ```json
-[{"title":"Recurve kamondan o‘q otish","description":"Recurve kamondan o‘q otish bilan shug‘ullanadi."}]
+[{"title":"Recurve kamondan o‘q otish","description":"Recurve kamon bilan nishonga otish mashg‘uloti.","category":"Sport","relatedTopics":["Recurve kamon","Nishonga olish"],"highlights":["Tana holati va muvozanat","Nafas va harakat nazorati","Xavfsizlik qoidalari"]}]
 ```
 
 ### `GET /api/programming`
 
 ```json
-{"languages":["Java","Python","C++","Kotlin"],"technologies":["Spring Boot","REST API","OOP","PostgreSQL","Oracle XE"],"tools":["Windows 10","Linux WSL","VS Code","PyCharm","IntelliJ IDEA","Android Studio"],"projects":[{"name":"for Teachers","description":"aiogram 3 va HEMIS bilan ishlovchi Telegram bot.","url":"TODO"}],"ctf":{"team":"NetForce","events":["Cyberkent CTF"],"areas":["Veb","Forensics","Steganografiya"]}}
+{"languages":["Java","Python","C++","Kotlin","JavaScript","TypeScript","HTML","CSS"],"technologies":["Spring Boot","Spring Security","REST API","React","PostgreSQL","H2","SQLite","Pyodide","PWA"],"tools":["Windows 10","Linux WSL","VS Code","IntelliJ IDEA","Android Studio","Git","Maven","Gradle"],"projects":[{"name":"Toshkent avtobus boti","description":"GTFS ma’lumotlari va Telegram mini app asosidagi loyiha.","url":"https://github.com/JahongirAR/BusToBot","category":"Telegram bot","technologies":["Python","Telegram Mini App","GTFS","Yandex Maps"]}],"ctf":{"team":"NetForce","events":["Cyberkent CTF"],"areas":["Veb","Forensics","Steganografiya"]}}
 ```
 
 ### `GET /api/topics`
 
 ```json
-[{"title":"Etik xakerlik","description":"Etik xakerlik mavzusiga qiziqadi."}]
+[{"title":"Etik xakerlik","description":"Zaifliklarni ruxsat bilan aniqlash va himoyani kuchaytirish.","category":"Kiberxavfsizlik","concepts":["Ruxsat va qamrov","Tahdid modeli"],"learningPath":["Tarmoq va veb asoslari","Ruxsatli laboratoriyada test","Topilmani hujjatlashtirish"],"practiceIdeas":["Faqat o‘quv laboratoriyasida ishlash"]}]
 ```
 
 ### `GET /api/books`
 
 ```json
-[{"title":"O‘tkan kunlar","author":"TODO","note":"Audio kitoblarni 1.75x tezlikda eshitadi."}]
+[{"title":"O‘tkan kunlar","author":"Abdulla Qodiriy","note":"Audio kitoblarni 1.75x tezlikda eshitadi.","genre":"Tarixiy roman","summary":"Otabek va Kumush taqdiri orqali XIX asr Turkistonidagi muhabbat va ijtimoiy hayot tasvirlanadi.","themes":["Muhabbat","Oila","Jamiyat"],"audio":true}]
 ```
 
 ### `GET /api/repos`
@@ -96,4 +96,4 @@ Xato javoblari stack trace oshkor qilmaydi:
 {"status":400,"message":"Noma’lum shahar: unknown","timestamp":"2026-12-28T14:00:00Z"}
 ```
 
-Biografiya bo‘limlari `src/main/resources/data/` ichidagi alohida JSON fayllardan o‘qiladi. Berilmagan ma’lumotlar `TODO` bilan belgilangan.
+Biografiya bo‘limlari `src/main/resources/data/` ichidagi alohida JSON fayllardan o‘qiladi. Ikki kitob uchun muallif ma’lumoti tekshirilayotgan bo‘lsa ham, holat brauzerda aniq ko‘rsatiladi.

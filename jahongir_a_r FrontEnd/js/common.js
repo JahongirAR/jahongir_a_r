@@ -78,10 +78,10 @@ const Site = (() => {
 
   function renderTags(element, values) {
     element.replaceChildren();
-    (Array.isArray(values) && values.length ? values : ['TODO']).forEach((value) => {
+    (Array.isArray(values) && values.length ? values : ['Ma’lumot mavjud emas']).forEach((value) => {
       const item = document.createElement('li');
       item.className = 'tag';
-      item.textContent = value || 'TODO';
+      item.textContent = value || 'Ma’lumot mavjud emas';
       element.append(item);
     });
   }

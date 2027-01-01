@@ -1,11 +1,24 @@
 {
   "name": "Jahongir Abduvahobov",
   "city": "Toshkent",
-  "summary": "Talaba, dasturchi va CTF ishtirokchisi.",
+  "summary": "Axborot xavfsizligi yo‘nalishida tahsil olayotgan talaba. Java, Spring Boot, Python va Kotlin’da web API, Telegram bot hamda Android loyihalarini ishlab chiqadi; CTF’da veb, forensics va steganografiya yo‘nalishlariga qiziqadi.",
   "contacts": [
     {
       "label": "GitHub",
       "url": "https://github.com/JahongirAR"
     }
+  ],
+  "focusAreas": [
+    "Java va Spring Boot backend dasturlash",
+    "Python va Telegram botlar",
+    "Axborot xavfsizligi va CTF",
+    "Kotlin va Android ilovalar",
+    "Veb interfeyslar va REST API"
+  ],
+  "highlights": [
+    "Xalqaro Islom akademiyasida axborot xavfsizligi yo‘nalishida tahsil oladi",
+    "NetForce jamoasi bilan CTF musobaqalarida qatnashadi",
+    "GitHub’da ochiq kodli loyihalarni ishlab chiqadi",
+    "Java, Python, C++ va Kotlin tillaridan foydalanadi"
   ]
 }

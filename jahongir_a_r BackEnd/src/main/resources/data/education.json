@@ -3,6 +3,21 @@
     "place": "Xalqaro Islom akademiyasi",
     "major": "Axborot xavfsizligi",
     "group": "AX-2024/2028",
-    "year": "2-bosqich"
+    "year": "2-bosqich",
+    "overview": "Axborot xavfsizligi yo‘nalishidagi ta’lim bilan bir qatorda, profilida quyidagi amaliy qiziqish va ko‘nikmalar ko‘rsatilgan.",
+    "focusAreas": [
+      "Axborot tizimlarini himoyalash",
+      "Veb xavfsizligi va xavfsiz dasturlash",
+      "Tarmoq xavfsizligi asoslari",
+      "Kriptografiya va ma’lumotlar maxfiyligi",
+      "Raqamli forensics va steganografiya",
+      "CTF topshiriqlarini tahlil qilish"
+    ],
+    "skills": [
+      "Xavfsizlik muammosini aniqlash va tavsiflash",
+      "Texnik mavzularni kichik amaliy mashqlar bilan o‘rganish",
+      "Topilgan yechimlarni hujjatlashtirish",
+      "Jamoaviy musobaqalarda hamkorlik qilish"
+    ]
   }
 ]

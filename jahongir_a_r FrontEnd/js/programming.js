@@ -1,10 +1,13 @@
 document.addEventListener('DOMContentLoaded', loadProgramming);
 
+let featuredProjects = [];
+
 async function loadProgramming() {
   const status = document.getElementById('programming-status');
   Site.showLoading(status, 'Dasturlash ma’lumotlari yuklanmoqda…');
   try {
     const data = await Site.get('/programming');
+    featuredProjects = Array.isArray(data.projects) ? data.projects : [];
     Site.renderTags(document.getElementById('languages-list'), data.languages);
     Site.renderTags(document.getElementById('technologies-list'), data.technologies);
     Site.renderTags(document.getElementById('tools-list'), data.tools);
@@ -22,37 +25,79 @@ async function loadProgramming() {
 
 function renderProjects(projects) {
   const list = document.getElementById('projects-list');
-  list.replaceChildren();
-  (Array.isArray(projects) && projects.length ? projects : [{ name: 'TODO', description: 'TODO' }]).forEach((project) => {
-    const item = document.createElement('div');
-    item.className = 'project-item';
-    const url = Site.safeUrl(project.url);
-    const details = document.createElement('div');
-    details.innerHTML = `<div class="project-name">${Site.escapeHtml(project.name || 'TODO')}</div><div class="project-description">${Site.escapeHtml(project.description || 'TODO')}</div>`;
-    item.append(details);
-    if (url) {
-      const anchor = document.createElement('a');
-      anchor.className = 'project-link';
-      anchor.href = url;
-      anchor.target = '_blank';
-      anchor.rel = 'noopener noreferrer';
-      anchor.textContent = 'Ko‘rish ↗';
-      item.append(anchor);
+  const search = document.getElementById('project-search');
+  const categorySelect = document.getElementById('project-category');
+  const count = document.getElementById('project-count');
+  const items = Array.isArray(projects) && projects.length ? projects : [{
+    name: 'Toshkent avtobus boti',
+    description: 'GTFS ma’lumotlari va Telegram mini app asosidagi loyiha.',
+    category: 'Telegram bot',
+    technologies: ['Python', 'GTFS', 'Telegram'],
+  }];
+  const categories = [...new Set(items.map((project) => project.category).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'uz'));
+  categorySelect.replaceChildren(new Option('Barcha yo‘nalishlar', ''));
+  categories.forEach((category) => categorySelect.add(new Option(category, category)));
+
+  const render = () => {
+    const query = search.value.trim().toLocaleLowerCase('uz');
+    const selectedCategory = categorySelect.value;
+    const filtered = items.filter((project) => {
+      const technologies = Array.isArray(project.technologies) ? project.technologies : [];
+      const searchable = [project.name, project.description, project.category, ...technologies]
+        .filter(Boolean).join(' ').toLocaleLowerCase('uz');
+      return (!query || searchable.includes(query)) && (!selectedCategory || project.category === selectedCategory);
+    });
+    list.replaceChildren();
+    count.textContent = `${filtered.length} / ${items.length} loyiha`;
+    filtered.forEach((project) => {
+      const item = document.createElement('article');
+      item.className = 'project-item';
+      const url = Site.safeUrl(project.url);
+      const details = document.createElement('div');
+      details.innerHTML = `<div class="project-heading"><span class="project-name">${Site.escapeHtml(project.name || 'Nomsiz loyiha')}</span><span class="project-category">${Site.escapeHtml(project.category || 'Loyiha')}</span></div><div class="project-description">${Site.escapeHtml(project.description || 'Tavsif ko‘rsatilmagan')}</div>`;
+      const technologies = document.createElement('ul');
+      technologies.className = 'project-technologies tag-list';
+      (Array.isArray(project.technologies) ? project.technologies : []).forEach((technology) => {
+        const tag = document.createElement('li');
+        tag.className = 'tag';
+        tag.textContent = technology;
+        technologies.append(tag);
+      });
+      details.append(technologies);
+      item.append(details);
+      if (url) {
+        const anchor = document.createElement('a');
+        anchor.className = 'project-link';
+        anchor.href = url;
+        anchor.target = '_blank';
+        anchor.rel = 'noopener noreferrer';
+        anchor.textContent = 'Ko‘rish ↗';
+        item.append(anchor);
+      }
+      list.append(item);
+    });
+    if (!filtered.length) {
+      const empty = document.createElement('p');
+      empty.className = 'programming-footer-note';
+      empty.textContent = 'Qidiruvga mos loyiha topilmadi.';
+      list.append(empty);
     }
-    list.append(item);
-  });
+  };
+  search.addEventListener('input', render);
+  categorySelect.addEventListener('change', render);
+  render();
 }
 
 function renderCtf(ctf) {
-  document.getElementById('ctf-team').textContent = ctf?.team || 'TODO';
+  document.getElementById('ctf-team').textContent = ctf?.team || 'NetForce';
   const details = document.getElementById('ctf-details');
   details.replaceChildren();
   if (!ctf) {
-    details.innerHTML = '<p>TODO</p>';
+    details.innerHTML = '<div class="ctf-meta"><div><strong>Musobaqalar</strong><ul class="tag-list"><li class="tag">Cyberkent CTF</li></ul></div><div><strong>Yo‘nalishlar</strong><ul class="tag-list"><li class="tag">Veb</li><li class="tag">Forensics</li><li class="tag">Steganografiya</li></ul></div></div>';
     return;
   }
-  const events = Array.isArray(ctf.events) && ctf.events.length ? ctf.events : ['TODO'];
-  const areas = Array.isArray(ctf.areas) && ctf.areas.length ? ctf.areas : ['TODO'];
+  const events = Array.isArray(ctf.events) && ctf.events.length ? ctf.events : ['Cyberkent CTF'];
+  const areas = Array.isArray(ctf.areas) && ctf.areas.length ? ctf.areas : ['Veb', 'Forensics', 'Steganografiya'];
   details.innerHTML = `<div class="ctf-meta"><div><strong>Musobaqalar</strong><ul class="tag-list">${events.map((item) => `<li class="tag">${Site.escapeHtml(item)}</li>`).join('')}</ul></div><div><strong>Yo‘nalishlar</strong><ul class="tag-list">${areas.map((item) => `<li class="tag">${Site.escapeHtml(item)}</li>`).join('')}</ul></div></div>`;
 }
 
@@ -72,14 +117,15 @@ async function loadRepos() {
         card.target = '_blank';
         card.rel = 'noopener noreferrer';
       }
-      const updated = repo.updatedAt ? new Date(repo.updatedAt).toLocaleDateString('uz-UZ') : 'TODO';
-      card.innerHTML = `<span class="repo-name">${Site.icon('repo')}${Site.escapeHtml(repo.name || 'TODO')}</span><span class="repo-description">${Site.escapeHtml(repo.description || 'TODO')}</span><span class="repo-meta"><span class="repo-language">${Site.escapeHtml(repo.language || 'TODO')}</span><span>★ ${Site.escapeHtml(repo.stars ?? 'TODO')}</span><span>${Site.escapeHtml(updated)}</span></span>`;
+      const featured = featuredProjects.find((project) => project.url?.replace(/\/$/, '').split('/').pop().toLowerCase() === repo.name?.toLowerCase());
+      const updated = repo.updatedAt ? new Date(repo.updatedAt).toLocaleDateString('uz-UZ') : 'Yangilanish sanasi yo‘q';
+      card.innerHTML = `<span class="repo-name">${Site.icon('repo')}${Site.escapeHtml(repo.name || 'Nomsiz repozitoriy')}</span><span class="repo-description">${Site.escapeHtml(repo.description || featured?.description || 'Tavsif GitHub’da berilmagan')}</span><span class="repo-meta"><span class="repo-language">${Site.escapeHtml(repo.language || 'Til ko‘rsatilmagan')}</span><span>★ ${Site.escapeHtml(repo.stars ?? 0)}</span><span>${Site.escapeHtml(updated)}</span></span>`;
       list.append(card);
     });
     if (!list.children.length) {
       const empty = document.createElement('p');
       empty.className = 'programming-footer-note';
-      empty.textContent = 'Repozitoriylar: TODO';
+      empty.textContent = 'Ochiq repozitoriyalar hozircha topilmadi.';
       list.append(empty);
     }
     Site.hideStatus(status);
